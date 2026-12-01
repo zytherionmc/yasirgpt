@@ -1,6 +1,0 @@
-{
-  "name": "YasırGPT",
-  "description": "Sohbet, 12 akıllı yazı aracı ve görsel stüdyo sunan Türkçe yapay zekâ çalışma alanı.",
-  "requestFramePermissions": ["microphone"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
